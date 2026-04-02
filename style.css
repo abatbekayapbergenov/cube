@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.cube {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: 1s;
+    font-size: 40px;
+}
+
+.left{
+    width: 200px;
+    height: 200px;
+    transform: rotateY(90deg) translateZ(-100px);
+    background-color: rgba(137, 43, 226, 0.459);
+}
+
+.right{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: rgba(165, 42, 42, 0.465);
+    left: 0;
+    top: 0;
+    transform: rotateY(90deg) translateZ(100px);
+}
+
+.top{
+    height: 200px;
+    width: 200px;
+    background-color: rgba(0, 255, 255, 0.516);
+    position: absolute;
+    top: 0;
+    transform: rotateX(90deg) translateZ(100px);
+}
+
+.bottom{
+   height: 200px;
+    width: 200px;
+    background-color: rgba(152, 42, 71, 0.452);
+    position: absolute;
+    top: 0;
+    transform: rotateX(90deg) translateZ(-100px); 
+}
+
+.front{
+    height: 200px;
+    width: 200px;
+    background-color: rgba(95, 158, 160, 0.534);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    transform: translateZ(100px);
+}
+.back{
+     height: 200px;
+    width: 200px;
+    background-color: rgba(212, 226, 21, 0.365);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    transform: translateZ(-100px);
+}
+
+.cubeSide{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cube:hover{
+    transform: rotateZ(360deg) rotateX(360deg) rotateY(360deg);
+    transition: 10s;
+}
